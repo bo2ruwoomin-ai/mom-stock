@@ -1,126 +1,126 @@
 {
-"builtAt": "2026-11-30 15:22 KST",
+"builtAt": "2026-12-01 04:38 KST",
 "krxDate": "2026-11-30",
-"usDate": "2026-11-27",
+"usDate": "2026-11-30",
 "quotes": [
 {
 "id": "KOSPI",
 "name": "코스피",
 "group": "KR",
-"value": 5155.03,
-"chg": 239.35,
-"chgPct": 4.87,
+"value": 5221.17,
+"chg": 305.49,
+"chgPct": 6.21,
 "digits": 2,
 "unit": "",
-"at": "오늘 15:21",
+"at": "최근 마감",
 "note": "네이버 금융"
 },
 {
 "id": "KOSDAQ",
 "name": "코스닥",
 "group": "KR",
-"value": 734.97,
-"chg": 25.98,
-"chgPct": 3.66,
+"value": 736.55,
+"chg": 27.56,
+"chgPct": 3.89,
 "digits": 2,
 "unit": "",
-"at": "오늘 15:21",
+"at": "최근 마감",
 "note": "네이버 금융"
 },
 {
 "id": "DJI",
 "name": "다우",
 "group": "US",
-"value": 50774.94,
-"chg": 591.991,
-"chgPct": 1.18,
+"value": 50888.62,
+"chg": 113.679,
+"chgPct": 0.22,
 "digits": 2,
 "unit": "",
-"at": "2026-11-28 03:38 KST",
+"at": "2026-12-01 04:37 KST",
 "note": "Yahoo Finance"
 },
 {
 "id": "SPX",
 "name": "S&P 500",
 "group": "US",
-"value": 7297.49,
-"chg": 114.71,
-"chgPct": 1.6,
+"value": 7346.15,
+"chg": 48.66,
+"chgPct": 0.67,
 "digits": 2,
 "unit": "",
-"at": "2026-11-28 03:38 KST",
+"at": "2026-12-01 04:37 KST",
 "note": "Yahoo Finance"
 },
 {
 "id": "IXIC",
 "name": "나스닥",
 "group": "US",
-"value": 24129.5,
-"chg": 543.699,
-"chgPct": 2.31,
+"value": 24428.0,
+"chg": 298.498,
+"chgPct": 1.24,
 "digits": 2,
 "unit": "",
-"at": "2026-11-28 04:15 KST",
+"at": "2026-12-01 04:37 KST",
 "note": "Yahoo Finance"
 },
 {
 "id": "SOX",
 "name": "필라델피아 반도체",
 "group": "US",
-"value": 9186.71,
-"chg": 411.846,
-"chgPct": 4.69,
+"value": 9490.93,
+"chg": 304.22,
+"chgPct": 3.31,
 "digits": 2,
 "unit": "",
-"at": "2026-11-28 04:15 KST",
+"at": "2026-12-01 04:37 KST",
 "note": "Yahoo Finance"
 },
 {
 "id": "VIX",
 "name": "VIX(공포지수)",
 "group": "VOL",
-"value": 23.81,
-"chg": -2.99,
-"chgPct": -11.16,
+"value": 22.0,
+"chg": -1.81,
+"chgPct": -7.6,
 "digits": 2,
 "unit": "",
-"at": "2026-11-28 03:15 KST",
+"at": "2026-12-01 04:22 KST",
 "note": "Yahoo Finance"
 },
 {
 "id": "USDKRW",
 "name": "원·달러",
 "group": "FX",
-"value": 1324.69,
-"chg": -18.84,
-"chgPct": -1.4,
+"value": 1324.65,
+"chg": -18.88,
+"chgPct": -1.41,
 "digits": 2,
 "unit": "원",
-"at": "2026-11-30 15:22 KST",
+"at": "2026-12-01 04:30 KST",
 "note": "Yahoo Finance"
 },
 {
 "id": "WTI",
 "name": "WTI 유가",
 "group": "CMD",
-"value": 84.22,
-"chg": 1.14,
-"chgPct": 1.37,
+"value": 82.35,
+"chg": -0.73,
+"chgPct": -0.88,
 "digits": 2,
 "unit": "$",
-"at": "2026-11-30 15:12 KST",
+"at": "2026-12-01 04:27 KST",
 "note": "Yahoo Finance"
 },
 {
 "id": "US10Y",
 "name": "미 국채 10년",
 "group": "RATE",
-"value": 4.936,
-"chg": 0.088,
+"value": 4.934,
+"chg": -0.002,
 "chgPct": null,
 "digits": 3,
 "unit": "%",
-"at": "2026-11-28 04:59 KST",
+"at": "2026-12-01 04:22 KST",
 "note": "Yahoo Finance"
 },
 {
@@ -152,12 +152,12 @@
 "id": "GOLD",
 "name": "금",
 "group": "CMD",
-"value": 3700.5,
-"chg": 60.9,
-"chgPct": 1.67,
+"value": 3657.9,
+"chg": 18.3,
+"chgPct": 0.5,
 "digits": 1,
 "unit": "$",
-"at": "2026-11-30 15:12 KST",
+"at": "2026-12-01 04:27 KST",
 "note": "Yahoo Finance"
 }
 ],
@@ -167,10 +167,47 @@
 "kosdaq": 1747,
 "krxDate": "2026-11-26",
 "krxNewest": "2026-11-30",
-"usDate": "2026-11-27",
-"builtAt": "2026-11-30 15:22 KST"
+"usDate": "2026-11-30",
+"builtAt": "2026-12-01 04:38 KST"
 },
 "items": [
+{
+"code": "051600",
+"name": "한전KPS",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 33350.0,
+"chgPct": -0.2989536621823663,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 1.5,
+"ai": {
+"stance": "반등 관찰",
+"score": 67,
+"buy": [
+32400,
+32650
+],
+"targets": [
+36750,
+38800
+],
+"stop": 31700,
+"rr": 5.18
+},
+"t": {
+"rsi": 14.0,
+"dd20": -22.8,
+"chg5": -4.17,
+"chg20": -19.74,
+"ma20": 37182.5,
+"volRatio": 0.48
+}
+},
 {
 "code": "003690",
 "name": "코리안리",
@@ -179,292 +216,33 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 11800,
-"chgPct": 0.0,
-"asOf": "오늘 15:21 장중",
+"price": 11620.0,
+"chgPct": 0.519031141868509,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 2.05,
 "ai": {
 "stance": "반등 관찰",
-"score": 67,
+"score": 66,
 "buy": [
-11410,
-11590
+11200,
+11410
 ],
 "targets": [
-12850,
-13480
+12670,
+13300
 ],
-"stop": 11200,
-"rr": 4.5
+"stop": 10990,
+"rr": 4.33
 },
 "t": {
 "rsi": 13.8,
-"dd20": -17.48,
+"dd20": -18.74,
 "chg5": -8.5,
 "chg20": -17.18,
 "ma20": 12953.0,
 "volRatio": 0.66
-}
-},
-{
-"code": "030200",
-"name": "KT",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 44200,
-"chgPct": -1.007838745800671,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 11.57,
-"ai": {
-"stance": "반등 관찰",
-"score": 65,
-"buy": [
-42400,
-43300
-],
-"targets": [
-48750,
-51400
-],
-"stop": 41500,
-"rr": 4.33
-},
-"t": {
-"rsi": 23.2,
-"dd20": -18.0,
-"chg5": -2.96,
-"chg20": 0.33,
-"ma20": 48815.0,
-"volRatio": 0.84
-}
-},
-{
-"code": "004370",
-"name": "농심",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 345000,
-"chgPct": -0.5763688760806907,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 2.14,
-"ai": {
-"stance": "반등 관찰",
-"score": 59,
-"buy": [
-327000,
-337500
-],
-"targets": [
-373500,
-406000
-],
-"stop": 319500,
-"rr": 3.23
-},
-"t": {
-"rsi": 23.6,
-"dd20": -17.66,
-"chg5": 2.78,
-"chg20": -9.41,
-"ma20": 373550.0,
-"volRatio": 0.6
-}
-},
-{
-"code": "017670",
-"name": "SK텔레콤",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 66800,
-"chgPct": 2.4539877300613577,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 13.85,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 58,
-"buy": [
-63500,
-64500
-],
-"targets": [
-76400,
-85400
-],
-"stop": 61200,
-"rr": 4.4
-},
-"t": {
-"rsi": 30.5,
-"dd20": -22.51,
-"chg5": -19.58,
-"chg20": -15.8,
-"ma20": 76365.0,
-"volRatio": 0.92
-}
-},
-{
-"code": "033780",
-"name": "KT&G",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 174100,
-"chgPct": -1.1918274687854669,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 18.63,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 58,
-"buy": [
-170500,
-170700
-],
-"targets": [
-183500,
-201000
-],
-"stop": 167100,
-"rr": 3.69
-},
-"t": {
-"rsi": 37.7,
-"dd20": -13.38,
-"chg5": -1.64,
-"chg20": -7.04,
-"ma20": 183475.0,
-"volRatio": 1.74
-}
-},
-{
-"code": "175330",
-"name": "JB금융지주",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 24250,
-"chgPct": 0.20661157024792765,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 4.54,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 58,
-"buy": [
-23650,
-23650
-],
-"targets": [
-26000,
-28000
-],
-"stop": 23050,
-"rr": 3.98
-},
-"t": {
-"rsi": 31.8,
-"dd20": -13.39,
-"chg5": -5.07,
-"chg20": -4.7,
-"ma20": 26010.0,
-"volRatio": 0.87
-}
-},
-{
-"code": "032640",
-"name": "LG유플러스",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 14470,
-"chgPct": -1.1612021857923538,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 6.32,
-"ai": {
-"stance": "반등 관찰",
-"score": 57,
-"buy": [
-13850,
-14170
-],
-"targets": [
-15300,
-16850
-],
-"stop": 13550,
-"rr": 2.82
-},
-"t": {
-"rsi": 27.5,
-"dd20": -14.83,
-"chg5": -1.98,
-"chg20": 6.74,
-"ma20": 15303.0,
-"volRatio": 0.45
-}
-},
-{
-"code": "207940",
-"name": "삼성바이오로직스",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 1342000,
-"chgPct": -0.6661732050333047,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 61.89,
-"ai": {
-"stance": "반등 관찰",
-"score": 56,
-"buy": [
-1260000,
-1312000
-],
-"targets": [
-1419000,
-1578000
-],
-"stop": 1230000,
-"rr": 2.37
-},
-"t": {
-"rsi": 28.1,
-"dd20": -14.96,
-"chg5": -2.76,
-"chg20": -2.12,
-"ma20": 1418550.0,
-"volRatio": 0.74
 }
 },
 {
@@ -475,33 +253,70 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 96900,
-"chgPct": 0.9374999999999911,
-"asOf": "오늘 15:21 장중",
+"price": 92900.0,
+"chgPct": 3.222222222222215,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 15.71,
 "ai": {
 "stance": "반등 관찰",
-"score": 56,
+"score": 62,
 "buy": [
-89600,
-94500
+89000,
+90500
 ],
 "targets": [
-107200,
-116400
+105100,
+112400
 ],
 "stop": 86600,
-"rr": 2.78
+"rr": 4.85
 },
 "t": {
 "rsi": 28.5,
-"dd20": -27.85,
+"dd20": -30.83,
 "chg5": -5.49,
 "chg20": -28.43,
 "ma20": 107185.0,
 "volRatio": 0.81
+}
+},
+{
+"code": "001120",
+"name": "LX인터내셔널",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 31700.0,
+"chgPct": -0.3144654088050314,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 1.23,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 61,
+"buy": [
+31000,
+31100
+],
+"targets": [
+34650,
+36400
+],
+"stop": 30400,
+"rr": 5.57
+},
+"t": {
+"rsi": 31.5,
+"dd20": -23.15,
+"chg5": -6.35,
+"chg20": -21.14,
+"ma20": 35140.0,
+"volRatio": 0.62
 }
 },
 {
@@ -512,29 +327,29 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 40450,
-"chgPct": -0.49200492004920493,
-"asOf": "오늘 15:21 장중",
+"price": 39100.0,
+"chgPct": 0.1280409731113874,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 1.65,
 "ai": {
 "stance": "반등 관찰",
-"score": 55,
+"score": 60,
 "buy": [
 37250,
-39200
+37850
 ],
 "targets": [
 43200,
-50600
+49200
 ],
 "stop": 36000,
-"rr": 2.24
+"rr": 3.64
 },
 "t": {
 "rsi": 15.8,
-"dd20": -21.61,
+"dd20": -24.22,
 "chg5": -5.67,
 "chg20": 2.36,
 "ma20": 43207.5,
@@ -542,1927 +357,225 @@
 }
 },
 {
-"code": "093320",
-"name": "케이아이엔엑스",
-"market": "코스닥",
+"code": "015760",
+"name": "한국전력",
+"market": "코스피",
 "ccy": "KRW",
 "kind": "stock",
-"cat": "코스닥",
+"cat": "코스피",
 "flag": "",
-"price": 172000,
+"price": 25550.0,
+"chgPct": 1.1881188118811892,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 16.4,
+"ai": {
+"stance": "반등 관찰",
+"score": 59,
+"buy": [
+24200,
+24850
+],
+"targets": [
+27850,
+30950
+],
+"stop": 23500,
+"rr": 3.28
+},
+"t": {
+"rsi": 23.8,
+"dd20": -20.9,
+"chg5": 1.19,
+"chg20": -9.72,
+"ma20": 27860.0,
+"volRatio": 0.54
+}
+},
+{
+"code": "030200",
+"name": "KT",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 45900.0,
+"chgPct": -0.21739130434782483,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 11.57,
+"ai": {
+"stance": "반등 관찰",
+"score": 59,
+"buy": [
+43400,
+45000
+],
+"targets": [
+48800,
+53100
+],
+"stop": 42500,
+"rr": 2.71
+},
+"t": {
+"rsi": 23.2,
+"dd20": -14.84,
+"chg5": -2.96,
+"chg20": 0.33,
+"ma20": 48815.0,
+"volRatio": 0.84
+}
+},
+{
+"code": "139480",
+"name": "이마트",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 63700.0,
 "chgPct": 0.0,
-"asOf": "오늘 15:21 장중",
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
-"mcapJo": 0.83,
+"mcapJo": 1.72,
 "ai": {
-"stance": "분할 매수 관찰",
-"score": 54,
+"stance": "반등 관찰",
+"score": 59,
 "buy": [
-170300,
-171000
+61000,
+62500
 ],
 "targets": [
-174300,
-178900
+67400,
+73200
 ],
-"stop": 169300,
-"rr": 2.67
+"stop": 59800,
+"rr": 2.89
 },
 "t": {
-"rsi": 30.4,
-"dd20": -3.86,
-"chg5": -2.01,
-"chg20": -3.61,
-"ma20": 174290.0,
-"volRatio": 0.16
+"rsi": 22.2,
+"dd20": -17.81,
+"chg5": -1.55,
+"chg20": -7.95,
+"ma20": 67370.0,
+"volRatio": 0.47
 }
 },
 {
-"code": "023530",
-"name": "롯데쇼핑",
+"code": "010140",
+"name": "삼성중공업",
 "market": "코스피",
 "ccy": "KRW",
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 77700,
-"chgPct": -0.5121638924455829,
-"asOf": "오늘 15:21 장중",
+"price": 13900.0,
+"chgPct": -1.836158192090398,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
-"mcapJo": 2.25,
+"mcapJo": 12.23,
 "ai": {
 "stance": "분할 매수 관찰",
-"score": 53,
+"score": 58,
 "buy": [
-75500,
-75500
+13070,
+13490
 ],
 "targets": [
-83000,
-95300
+15970,
+17210
 ],
-"stop": 73300,
-"rr": 3.43
+"stop": 12660,
+"rr": 4.33
 },
 "t": {
-"rsi": 34.5,
-"dd20": -19.06,
-"chg5": -6.37,
-"chg20": -3.52,
-"ma20": 83040.0,
-"volRatio": 0.57
+"rsi": 33.8,
+"dd20": -22.99,
+"chg5": -13.93,
+"chg20": -11.58,
+"ma20": 15972.0,
+"volRatio": 0.69
 }
 },
 {
-"code": "111770",
-"name": "영원무역",
+"code": "000880",
+"name": "한화",
 "market": "코스피",
 "ccy": "KRW",
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 70200,
-"chgPct": -0.14224751066855834,
-"asOf": "오늘 15:21 장중",
+"price": 65800.0,
+"chgPct": -1.6442451420029869,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
-"mcapJo": 3.17,
+"mcapJo": 3.51,
 "ai": {
-"stance": "분할 매수 관찰",
-"score": 53,
+"stance": "반등 관찰",
+"score": 58,
 "buy": [
-65900,
-68600
+62800,
+63900
 ],
 "targets": [
 75100,
-78300
+80700
 ],
-"stop": 64300,
-"rr": 2.64
+"stop": 60900,
+"rr": 4.82
 },
 "t": {
-"rsi": 47.9,
-"dd20": -5.01,
-"chg5": 1.85,
-"chg20": 4.53,
-"ma20": 70050.0,
-"volRatio": 0.55
+"rsi": 22.1,
+"dd20": -31.95,
+"chg5": -6.27,
+"chg20": -28.4,
+"ma20": 77020.0,
+"volRatio": 1.09
 }
 },
 {
-"code": "375500",
-"name": "DL이앤씨",
+"code": "034220",
+"name": "LG디스플레이",
 "market": "코스피",
 "ccy": "KRW",
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 45700,
-"chgPct": 0.3293084522502765,
-"asOf": "오늘 15:21 장중",
+"price": 6470.0,
+"chgPct": -1.3719512195121908,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
-"mcapJo": 1.7,
+"mcapJo": 3.23,
 "ai": {
 "stance": "분할 매수 관찰",
-"score": 53,
+"score": 58,
 "buy": [
-43100,
-44300
+6200,
+6340
 ],
 "targets": [
-50800,
-57000
+7040,
+7540
 ],
-"stop": 41700,
-"rr": 3.55
+"stop": 6070,
+"rr": 3.84
 },
 "t": {
-"rsi": 34.3,
-"dd20": -20.52,
-"chg5": -13.07,
-"chg20": -24.05,
-"ma20": 50810.0,
-"volRatio": 1.03
-}
-},
-{
-"code": "105560",
-"name": "KB금융",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 145700,
-"chgPct": 0.4827586206896495,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 51.54,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 52,
-"buy": [
-139100,
-142400
-],
-"targets": [
-152800,
-163700
-],
-"stop": 135900,
-"rr": 2.44
-},
-"t": {
-"rsi": 43.7,
-"dd20": -11.0,
-"chg5": -4.97,
-"chg20": -7.33,
-"ma20": 152805.0,
-"volRatio": 1.42
-}
-},
-{
-"code": "073240",
-"name": "금호타이어",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 5030,
-"chgPct": -0.1984126984126977,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 1.43,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 52,
-"buy": [
-4900,
-4925
-],
-"targets": [
-5260,
-5730
-],
-"stop": 4795,
-"rr": 2.98
-},
-"t": {
-"rsi": 40.8,
-"dd20": -12.22,
-"chg5": -5.78,
-"chg20": -3.77,
-"ma20": 5264.25,
-"volRatio": 0.46
-}
-},
-{
-"code": "035250",
-"name": "강원랜드",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 13780,
-"chgPct": -1.5010721944245908,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 3.0,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 51,
-"buy": [
-13550,
-13600
-],
-"targets": [
-14090,
-14600
-],
-"stop": 13370,
-"rr": 2.52
-},
-"t": {
-"rsi": 40.0,
-"dd20": -5.62,
-"chg5": -0.78,
-"chg20": 2.79,
-"ma20": 14088.5,
-"volRatio": 0.67
-}
-},
-{
-"code": "036460",
-"name": "한국가스공사",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 35750,
-"chgPct": 0.5625879043600568,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 3.29,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 51,
-"buy": [
-34650,
-35150
-],
-"targets": [
-37100,
-39000
-],
-"stop": 34050,
-"rr": 2.6
-},
-"t": {
-"rsi": 45.5,
-"dd20": -8.33,
-"chg5": -6.55,
-"chg20": -3.39,
-"ma20": 37105.0,
-"volRatio": 0.53
-}
-},
-{
-"code": "078930",
-"name": "GS",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 71500,
-"chgPct": 2.1428571428571352,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 6.35,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 50,
-"buy": [
-66000,
-69200
-],
-"targets": [
-78300,
-88000
-],
-"stop": 63700,
-"rr": 2.75
-},
-"t": {
-"rsi": 34.1,
-"dd20": -18.75,
-"chg5": -15.66,
-"chg20": -17.19,
-"ma20": 78330.0,
-"volRatio": 0.53
-}
-},
-{
-"code": "138930",
-"name": "BNK금융지주",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 12640,
-"chgPct": 0.8778930566640142,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 3.83,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 49,
-"buy": [
-12190,
-12390
-],
-"targets": [
-13000,
-13780
-],
-"stop": 11940,
-"rr": 2.02
-},
-"t": {
-"rsi": 44.4,
-"dd20": -8.27,
-"chg5": -6.02,
-"chg20": -7.56,
-"ma20": 12997.0,
-"volRatio": 0.74
-}
-},
-{
-"code": "005830",
-"name": "DB손해보험",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 162800,
-"chgPct": 1.306782825140007,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 10.8,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 48,
-"buy": [
-154600,
-158600
-],
-"targets": [
-169800,
-186300
-],
-"stop": 150400,
-"rr": 2.13
-},
-"t": {
-"rsi": 44.3,
-"dd20": -12.61,
-"chg5": -2.14,
-"chg20": -9.4,
-"ma20": 169815.0,
-"volRatio": 0.61
-}
-},
-{
-"code": "021240",
-"name": "코웨이",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 99000,
-"chgPct": 0.917431192660545,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 7.06,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 48,
-"buy": [
-94300,
-96400
-],
-"targets": [
-103200,
-110000
-],
-"stop": 91700,
-"rr": 2.16
-},
-"t": {
-"rsi": 38.7,
-"dd20": -10.0,
-"chg5": -7.08,
-"chg20": -1.87,
-"ma20": 103245.0,
-"volRatio": 0.61
-}
-},
-{
-"code": "007390",
-"name": "네이처셀",
-"market": "코스닥",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스닥",
-"flag": "",
-"price": 21900,
-"chgPct": -0.9049773755656076,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 1.31,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 48,
-"buy": [
-19880,
-21250
-],
-"targets": [
-23900,
-25250
-],
-"stop": 18950,
-"rr": 2.1
-},
-"t": {
-"rsi": 38.4,
-"dd20": -6.21,
-"chg5": -6.02,
-"chg20": -8.56,
-"ma20": 21477.5,
-"volRatio": 1.07
-}
-},
-{
-"code": "294870",
-"name": "IPARK현대산업개발",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 23400,
-"chgPct": 1.0799136069114423,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 1.54,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 48,
-"buy": [
-22700,
-22850
-],
-"targets": [
-24200,
-25950
-],
-"stop": 22150,
-"rr": 2.33
-},
-"t": {
-"rsi": 46.6,
-"dd20": -9.83,
-"chg5": -6.02,
-"chg20": -6.21,
-"ma20": 24220.0,
-"volRatio": 0.36
-}
-},
-{
-"code": "425420",
-"name": "티에프이",
-"market": "코스닥",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스닥",
-"flag": "",
-"price": 58000,
-"chgPct": 9.227871939736353,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 0.65,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 46,
-"buy": [
-51400,
-53600
-],
-"targets": [
-73000,
-92700
-],
-"stop": 46950,
-"rr": 3.73
-},
-"t": {
-"rsi": 43.5,
-"dd20": -37.43,
-"chg5": -29.79,
-"chg20": -38.39,
-"ma20": 73045.0,
-"volRatio": 0.8
-}
-},
-{
-"code": "144960",
-"name": "뉴파워프라즈마",
-"market": "코스닥",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스닥",
-"flag": "",
-"price": 10070,
-"chgPct": 4.895833333333344,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 0.4,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 46,
-"buy": [
-9190,
-9360
-],
-"targets": [
-12070,
-14780
-],
-"stop": 8480,
-"rr": 3.51
-},
-"t": {
-"rsi": 42.7,
-"dd20": -31.87,
-"chg5": -22.77,
-"chg20": -39.74,
-"ma20": 12066.0,
-"volRatio": 0.85
-}
-},
-{
-"code": "0158S0",
-"name": "엘리스",
-"market": "코스닥",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스닥",
-"flag": "",
-"price": 50300,
-"chgPct": 8.055853920515577,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 0.48,
-"ai": {
-"stance": "반등 관찰",
-"score": 44,
-"buy": [
-41550,
-46450
-],
-"targets": [
-57600,
-78000
-],
-"stop": 37700,
-"rr": 2.16
-},
-"t": {
-"rsi": 20.4,
-"dd20": -35.51,
-"chg5": -17.93,
-"chg20": -39.17,
-"ma20": 57605.0,
-"volRatio": 0.26
-}
-},
-{
-"code": "023160",
-"name": "태광",
-"market": "코스닥",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스닥",
-"flag": "",
-"price": 20100,
-"chgPct": 2.6033690658499253,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 0.47,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 43,
-"buy": [
-17760,
-19200
-],
-"targets": [
-23300,
-27250
-],
-"stop": 16860,
-"rr": 2.98
-},
-"t": {
-"rsi": 37.6,
-"dd20": -32.09,
-"chg5": -16.62,
-"chg20": -27.84,
-"ma20": 23309.5,
-"volRatio": 0.42
-}
-},
-{
-"code": "059090",
-"name": "미코",
-"market": "코스닥",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스닥",
-"flag": "",
-"price": 17820,
-"chgPct": 2.886836027713624,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 0.54,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 41,
-"buy": [
-15990,
-16860
-],
-"targets": [
-20100,
-25000
-],
-"stop": 15030,
-"rr": 2.63
-},
-"t": {
-"rsi": 40.6,
-"dd20": -28.72,
-"chg5": -20.3,
-"chg20": -36.43,
-"ma20": 20093.0,
-"volRatio": 0.57
-}
-},
-{
-"code": "159010",
-"name": "아스플로",
-"market": "코스닥",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스닥",
-"flag": "",
-"price": 25600,
-"chgPct": 4.918032786885251,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 0.32,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 41,
-"buy": [
-23000,
-23700
-],
-"targets": [
-29250,
-39200
-],
-"stop": 21100,
-"rr": 2.61
-},
-"t": {
-"rsi": 50.6,
-"dd20": -34.69,
-"chg5": -15.8,
-"chg20": -31.98,
-"ma20": 29237.5,
-"volRatio": 0.87
-}
-},
-{
-"code": "253590",
-"name": "네오셈",
-"market": "코스닥",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스닥",
-"flag": "",
-"price": 12230,
-"chgPct": 9.982014388489201,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 0.47,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 40,
-"buy": [
-10470,
-11470
-],
-"targets": [
-13620,
-17920
-],
-"stop": 9710,
-"rr": 2.11
-},
-"t": {
-"rsi": 46.1,
-"dd20": -31.75,
-"chg5": -13.33,
-"chg20": -40.42,
-"ma20": 13622.0,
-"volRatio": 0.58
-}
-},
-{
-"code": "131290",
-"name": "티에스이",
-"market": "코스닥",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스닥",
-"flag": "",
-"price": 168400,
-"chgPct": 3.1862745098039325,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 1.67,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 38,
-"buy": [
-146500,
-155800
-],
-"targets": [
-194400,
-269000
-],
-"stop": 133900,
-"rr": 2.5
-},
-"t": {
-"rsi": 47.4,
-"dd20": -37.4,
-"chg5": -23.65,
-"chg20": -42.0,
-"ma20": 194370.0,
-"volRatio": 0.49
-}
-},
-{
-"code": "183300",
-"name": "코미코",
-"market": "코스닥",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스닥",
-"flag": "",
-"price": 16795,
-"chgPct": 7.522407170294487,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 0.73,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 35,
-"buy": [
-14130,
-15910
-],
-"targets": [
-18730,
-23650
-],
-"stop": 13180,
-"rr": 2.02
-},
-"t": {
-"rsi": 42.4,
-"dd20": -28.99,
-"chg5": -27.64,
-"chg20": -42.67,
-"ma20": 18731.0,
-"volRatio": 1.61
-}
-},
-{
-"code": "QQQ",
-"name": "인베스코 QQQ",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "etf",
-"cat": "미국 ETF",
-"flag": null,
-"price": 650.99,
-"chgPct": 2.691148865016646,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "관망",
-"score": 45,
-"buy": [
-616.01,
-639.33
-],
-"targets": [
-663.51,
-701.45
-],
-"stop": 594.57,
-"rr": 1.08
-},
-"t": {
-"rsi": 48.8,
-"dd20": -7.19,
-"chg5": 0.92,
-"chg20": -9.0,
-"ma20": 663.5130000000001,
-"volRatio": 0.56
-}
-},
-{
-"code": "AAPL",
-"name": "애플",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 358.54,
-"chgPct": 0.8324427695596048,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "추격 자제 · 눌림 대기",
-"score": 51,
-"buy": [
-346.88,
-354.65
-],
-"targets": [
-370.2,
-377.97
-],
-"stop": 321.44,
-"rr": 0.66
-},
-"t": {
-"rsi": 66.0,
-"dd20": -0.63,
-"chg5": 2.67,
-"chg20": 2.76,
-"ma20": 349.153,
-"volRatio": 0.44
-}
-},
-{
-"code": "AVGO",
-"name": "브로드컴",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 312.34,
-"chgPct": 3.8157282456956487,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 41,
-"buy": [
-278.65,
-301.11
-],
-"targets": [
-325.36,
-369.82
-],
-"stop": 266.77,
-"rr": 1.53
-},
-"t": {
-"rsi": 54.5,
-"dd20": -15.54,
-"chg5": -9.9,
-"chg20": -9.47,
-"ma20": 325.3565,
-"volRatio": 0.53
-}
-},
-{
-"code": "VOO",
-"name": "뱅가드 S&P500 ETF",
-"market": "NYSE Arca",
-"ccy": "USD",
-"kind": "etf",
-"cat": "미국 ETF",
-"flag": null,
-"price": 669.79,
-"chgPct": 1.657383095299525,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "관망",
-"score": 44,
-"buy": [
-646.38,
-661.99
-],
-"targets": [
-678.75,
-707.09
-],
-"stop": 623.44,
-"rr": 0.8
-},
-"t": {
-"rsi": 47.7,
-"dd20": -5.28,
-"chg5": 1.79,
-"chg20": -5.31,
-"ma20": 678.7549999999999,
-"volRatio": 0.46
-}
-},
-{
-"code": "IWM",
-"name": "iShares 러셀2000",
-"market": "NYSE Arca",
-"ccy": "USD",
-"kind": "etf",
-"cat": "미국 ETF",
-"flag": null,
-"price": 273.79,
-"chgPct": 1.8298806114479094,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "관망",
-"score": 43,
-"buy": [
-264.36,
-270.65
-],
-"targets": [
-273.88,
-286.17
-],
-"stop": 253.18,
-"rr": 0.45
-},
-"t": {
-"rsi": 50.1,
-"dd20": -4.33,
-"chg5": 3.62,
-"chg20": -3.6,
-"ma20": 273.8785,
-"volRatio": 0.57
-}
-},
-{
-"code": "SOXX",
-"name": "iShares 반도체 ETF",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "etf",
-"cat": "미국 ETF",
-"flag": null,
-"price": 134.07,
-"chgPct": 4.758556024378802,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 41,
-"buy": [
-118.47,
-128.87
-],
-"targets": [
-142.59,
-161.13
-],
-"stop": 112.98,
-"rr": 1.77
-},
-"t": {
-"rsi": 48.6,
-"dd20": -16.79,
-"chg5": -2.81,
-"chg20": -21.73,
-"ma20": 142.58817,
-"volRatio": 0.8
-}
-},
-{
-"code": "DIA",
-"name": "SPDR 다우 ETF",
-"market": "NYSE Arca",
-"ccy": "USD",
-"kind": "etf",
-"cat": "미국 ETF",
-"flag": null,
-"price": 507.6,
-"chgPct": 1.26279250703214,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "관망",
-"score": 43,
-"buy": [
-493.33,
-502.84
-],
-"targets": [
-511.46,
-536.6
-],
-"stop": 474.64,
-"rr": 0.57
-},
-"t": {
-"rsi": 47.3,
-"dd20": -5.4,
-"chg5": 3.43,
-"chg20": -2.89,
-"ma20": 511.4625000000001,
-"volRatio": 0.51
-}
-},
-{
-"code": "COIN",
-"name": "코인베이스",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 107.04,
-"chgPct": 3.200925568839197,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "반등 관찰",
-"score": 51,
-"buy": [
-95.81,
-103.3
-],
-"targets": [
-124.54,
-136.97
-],
-"stop": 91.14,
-"rr": 2.97
-},
-"t": {
-"rsi": 27.5,
-"dd20": -30.19,
-"chg5": -1.68,
-"chg20": -33.35,
-"ma20": 124.54099999999998,
-"volRatio": 0.53
-}
-},
-{
-"code": "LLY",
-"name": "일라이 릴리",
-"market": "NYSE",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 1392.38,
-"chgPct": 0.011492436540216922,
-"asOf": "2026-11-28 03:01 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "관망",
-"score": 46,
-"buy": [
-1334.77,
-1373.18
-],
-"targets": [
-1400.6,
-1475.25
-],
-"stop": 1314.02,
-"rr": 1.17
-},
-"t": {
-"rsi": 56.8,
-"dd20": -5.62,
-"chg5": 3.05,
-"chg20": 1.36,
-"ma20": 1400.5965,
-"volRatio": 0.53
-}
-},
-{
-"code": "NVDA",
-"name": "엔비디아",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 150.49,
-"chgPct": 0.7970529135967741,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 40,
-"buy": [
-127.46,
-142.81
-],
-"targets": [
-169.32,
-209.98
-],
-"stop": 116.82,
-"rr": 1.87
-},
-"t": {
-"rsi": 35.8,
-"dd20": -28.33,
-"chg5": 3.09,
-"chg20": -29.57,
-"ma20": 169.31900000000005,
-"volRatio": 0.53
-}
-},
-{
-"code": "META",
-"name": "메타",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 628.96,
-"chgPct": 3.1267933561789807,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "추격 자제 · 눌림 대기",
-"score": 48,
-"buy": [
-591.82,
-616.58
-],
-"targets": [
-666.1,
-690.86
-],
-"stop": 546.3,
-"rr": 1.07
-},
-"t": {
-"rsi": 54.1,
-"dd20": -3.01,
-"chg5": 5.49,
-"chg20": 0.71,
-"ma20": 615.49,
-"volRatio": 0.61
-}
-},
-{
-"code": "GOOGL",
-"name": "알파벳(구글)",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 274.96,
-"chgPct": 0.681069205419238,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 48,
-"buy": [
-262.73,
-269.09
-],
-"targets": [
-282.61,
-304.97
-],
-"stop": 256.86,
-"rr": 1.84
-},
-"t": {
-"rsi": 43.9,
-"dd20": -9.84,
-"chg5": 0.84,
-"chg20": -3.12,
-"ma20": 282.6055,
-"volRatio": 0.5
-}
-},
-{
-"code": "ORCL",
-"name": "오라클",
-"market": "NYSE",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 107.13,
-"chgPct": 3.12860993453985,
-"asOf": "2026-11-28 03:02 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 45,
-"buy": [
-99.34,
-103.22
-],
-"targets": [
-117.18,
-135.2
-],
-"stop": 95.43,
-"rr": 2.72
-},
-"t": {
-"rsi": 43.5,
-"dd20": -20.76,
-"chg5": -3.11,
-"chg20": -23.24,
-"ma20": 117.18050000000001,
-"volRatio": 0.38
-}
-},
-{
-"code": "SCHD",
-"name": "슈왑 배당 ETF",
-"market": "NYSE Arca",
-"ccy": "USD",
-"kind": "etf",
-"cat": "미국 ETF",
-"flag": null,
-"price": 35.67,
-"chgPct": 1.0767922924341145,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "추격 자제 · 눌림 대기",
-"score": 48,
-"buy": [
-34.82,
-35.39
-],
-"targets": [
-36.52,
-37.09
-],
-"stop": 33.58,
-"rr": 0.93
-},
-"t": {
-"rsi": 55.0,
-"dd20": -1.95,
-"chg5": 4.3,
-"chg20": 0.17,
-"ma20": 35.3915,
-"volRatio": 0.55
-}
-},
-{
-"code": "JPM",
-"name": "JP모건",
-"market": "NYSE",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 322.96,
-"chgPct": 1.9637557618235713,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 48,
-"buy": [
-311.42,
-319.11
-],
-"targets": [
-332.63,
-353.73
-],
-"stop": 305.33,
-"rr": 1.75
-},
-"t": {
-"rsi": 40.7,
-"dd20": -10.24,
-"chg5": 0.86,
-"chg20": -6.0,
-"ma20": 332.629,
-"volRatio": 0.48
-}
-},
-{
-"code": "INTC",
-"name": "인텔",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 57.4,
-"chgPct": 5.379107765742619,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "관망",
-"score": 36,
-"buy": [
-50.27,
-55.02
-],
-"targets": [
-57.63,
-68.77
-],
-"stop": 46.78,
-"rr": 0.85
-},
-"t": {
-"rsi": 51.5,
-"dd20": -16.53,
-"chg5": 3.02,
-"chg20": -37.66,
-"ma20": 57.629000000000005,
-"volRatio": 0.47
-}
-},
-{
-"code": "MSFT",
-"name": "마이크로소프트",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 492.85,
-"chgPct": 0.5960035107056116,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 55,
-"buy": [
-477.39,
-484.4
-],
-"targets": [
-515.27,
-559.15
-],
-"stop": 468.94,
-"rr": 2.88
-},
-"t": {
-"rsi": 32.1,
-"dd20": -11.86,
-"chg5": -1.09,
-"chg20": -7.03,
-"ma20": 515.2729999999999,
-"volRatio": 0.41
-}
-},
-{
-"code": "PLTR",
-"name": "팔란티어",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 172.17,
-"chgPct": 5.244819365486886,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "추격 자제 · 눌림 대기",
-"score": 45,
-"buy": [
-158.28,
-167.54
-],
-"targets": [
-186.06,
-193.92
-],
-"stop": 137.65,
-"rr": 0.92
-},
-"t": {
-"rsi": 58.4,
-"dd20": -11.22,
-"chg5": 12.03,
-"chg20": -12.35,
-"ma20": 165.1,
-"volRatio": 0.58
-}
-},
-{
-"code": "SPY",
-"name": "SPDR S&P500 ETF",
-"market": "NYSE Arca",
-"ccy": "USD",
-"kind": "etf",
-"cat": "미국 ETF",
-"flag": null,
-"price": 728.32,
-"chgPct": 1.6213199386075017,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "관망",
-"score": 44,
-"buy": [
-702.65,
-719.76
-],
-"targets": [
-738.28,
-775.64
-],
-"stop": 678.19,
-"rr": 0.82
-},
-"t": {
-"rsi": 47.7,
-"dd20": -6.1,
-"chg5": 1.74,
-"chg20": -5.33,
-"ma20": 738.2770000000002,
-"volRatio": 0.62
-}
-},
-{
-"code": "ASML",
-"name": "ASML",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 1325.82,
-"chgPct": 1.7450962335390008,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 48,
-"buy": [
-1235.1,
-1288.69
-],
-"targets": [
-1431.3,
-1609.26
-],
-"stop": 1197.97,
-"rr": 2.65
-},
-"t": {
-"rsi": 42.2,
-"dd20": -17.61,
-"chg5": -2.24,
-"chg20": -20.88,
-"ma20": 1431.3004999999998,
-"volRatio": 0.53
-}
-},
-{
-"code": "TSM",
-"name": "TSMC",
-"market": "NYSE",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 353.34,
-"chgPct": 3.2131798796518174,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 43,
-"buy": [
-318.48,
-341.34
-],
-"targets": [
-375.58,
-418.09
-],
-"stop": 306.48,
-"rr": 1.95
-},
-"t": {
-"rsi": 44.9,
-"dd20": -15.49,
-"chg5": 0.36,
-"chg20": -18.17,
-"ma20": 375.57800000000003,
-"volRatio": 0.49
-}
-},
-{
-"code": "MU",
-"name": "마이크론",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 646.95,
-"chgPct": 7.6008316008316035,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 40,
-"buy": [
-548.13,
-612.0
-],
-"targets": [
-728.44,
-906.54
-],
-"stop": 513.18,
-"rr": 2.22
-},
-"t": {
-"rsi": 46.5,
-"dd20": -28.64,
-"chg5": -6.3,
-"chg20": -30.75,
-"ma20": 728.4355000000002,
-"volRatio": 0.73
-}
-},
-{
-"code": "GLD",
-"name": "SPDR 금 ETF",
-"market": "NYSE Arca",
-"ccy": "USD",
-"kind": "etf",
-"cat": "미국 ETF",
-"flag": null,
-"price": 334.4,
-"chgPct": 2.1224614444953493,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "반등 관찰",
-"score": 52,
-"buy": [
-321.01,
-329.94
-],
-"targets": [
-352.33,
-370.1
-],
-"stop": 309.5,
-"rr": 1.68
-},
-"t": {
-"rsi": 29.2,
-"dd20": -12.04,
-"chg5": -0.23,
-"chg20": -9.27,
-"ma20": 352.328,
-"volRatio": 0.6
-}
-},
-{
-"code": "TLT",
-"name": "iShares 20년+ 국채",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "etf",
-"cat": "미국 ETF",
-"flag": null,
-"price": 81.27,
-"chgPct": -1.179474708171202,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "추격 자제 · 눌림 대기",
-"score": 54,
-"buy": [
-80.04,
-80.86
-],
-"targets": [
-82.5,
-83.32
-],
-"stop": 78.7,
-"rr": 1.17
-},
-"t": {
-"rsi": 45.3,
-"dd20": -1.86,
-"chg5": 1.14,
-"chg20": -0.27,
-"ma20": 81.0395,
-"volRatio": 0.96
-}
-},
-{
-"code": "SMH",
-"name": "VanEck 반도체 ETF",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "etf",
-"cat": "미국 ETF",
-"flag": null,
-"price": 440.06,
-"chgPct": 4.166074894664584,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 43,
-"buy": [
-393.88,
-424.25
-],
-"targets": [
-470.51,
-535.32
-],
-"stop": 378.07,
-"rr": 1.98
-},
-"t": {
-"rsi": 45.6,
-"dd20": -17.79,
-"chg5": -1.66,
-"chg20": -21.65,
-"ma20": 470.51449999999994,
-"volRatio": 0.56
-}
-},
-{
-"code": "TSLA",
-"name": "테슬라",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 400.0,
-"chgPct": 5.224391013837004,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "추격 자제 · 눌림 대기",
-"score": 46,
-"buy": [
-369.83,
-389.94
-],
-"targets": [
-430.17,
-450.28
-],
-"stop": 328.09,
-"rr": 0.97
-},
-"t": {
-"rsi": 62.8,
-"dd20": -3.44,
-"chg5": 6.83,
-"chg20": -0.82,
-"ma20": 381.9825,
-"volRatio": 0.75
-}
-},
-{
-"code": "AMZN",
-"name": "아마존",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 254.12,
-"chgPct": 3.964325164668825,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "관망",
-"score": 43,
-"buy": [
-237.87,
-248.7
-],
-"targets": [
-257.7,
-275.34
-],
-"stop": 223.94,
-"rr": 0.75
-},
-"t": {
-"rsi": 47.0,
-"dd20": -7.71,
-"chg5": -1.26,
-"chg20": 4.24,
-"ma20": 257.704,
-"volRatio": 0.49
-}
-},
-{
-"code": "AMD",
-"name": "AMD",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 424.54,
-"chgPct": 4.558776445090285,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "분할 매수 관찰",
-"score": 41,
-"buy": [
-370.4,
-399.28
-],
-"targets": [
-482.13,
-594.0
-],
-"stop": 345.13,
-"rr": 2.45
-},
-"t": {
-"rsi": 47.3,
-"dd20": -28.53,
-"chg5": -13.22,
-"chg20": -25.05,
-"ma20": 482.12600000000003,
-"volRatio": 0.47
-}
-},
-{
-"code": "NFLX",
-"name": "넷플릭스",
-"market": "나스닥",
-"ccy": "USD",
-"kind": "stock",
-"cat": "미국 주식",
-"flag": null,
-"price": 60.93,
-"chgPct": 2.5584918363911857,
-"asOf": "2026-11-28 03:00 KST",
-"lastDate": "2026-11-27",
-"stale": false,
-"mcapJo": null,
-"ai": {
-"stance": "관망",
-"score": 44,
-"buy": [
-58.07,
-59.98
-],
-"targets": [
-61.63,
-67.49
-],
-"stop": 55.61,
-"rr": 0.76
-},
-"t": {
-"rsi": 41.6,
-"dd20": -9.72,
-"chg5": 4.23,
-"chg20": -1.8,
-"ma20": 61.62700000000001,
-"volRatio": 0.54
+"rsi": 37.0,
+"dd20": -14.53,
+"chg5": -8.74,
+"chg20": -13.15,
+"ma20": 7039.0,
+"volRatio": 0.68
 }
 },
 {
@@ -2473,33 +586,2142 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 187800,
-"chgPct": 4.8576214405360085,
-"asOf": "오늘 15:21 장중",
+"price": 171300.0,
+"chgPct": 0.35149384885764245,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 1001.47,
 "ai": {
 "stance": "분할 매수 관찰",
-"score": 48,
+"score": 57,
 "buy": [
-171100,
-182200
+160200,
+165700
 ],
 "targets": [
 198100,
-232000
+216000
 ],
-"stop": 164400,
-"rr": 1.75
+"stop": 154600,
+"rr": 4.21
 },
 "t": {
 "rsi": 40.8,
-"dd20": -19.05,
+"dd20": -26.16,
 "chg5": -13.0,
 "chg20": -26.16,
 "ma20": 198060.0,
 "volRatio": 0.74
+}
+},
+{
+"code": "017670",
+"name": "SK텔레콤",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 64500.0,
+"chgPct": -3.007518796992481,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 13.85,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 57,
+"buy": [
+59800,
+62200
+],
+"targets": [
+76100,
+83100
+],
+"stop": 57500,
+"rr": 4.33
+},
+"t": {
+"rsi": 30.5,
+"dd20": -25.17,
+"chg5": -19.58,
+"chg20": -15.8,
+"ma20": 76365.0,
+"volRatio": 0.92
+}
+},
+{
+"code": "175330",
+"name": "JB금융지주",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 24350.0,
+"chgPct": -2.012072434607648,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 4.54,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 57,
+"buy": [
+23650,
+23750
+],
+"targets": [
+26000,
+28000
+],
+"stop": 23050,
+"rr": 3.59
+},
+"t": {
+"rsi": 31.8,
+"dd20": -13.04,
+"chg5": -5.07,
+"chg20": -4.7,
+"ma20": 26010.0,
+"volRatio": 0.87
+}
+},
+{
+"code": "009830",
+"name": "한화솔루션",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 19110.0,
+"chgPct": -1.7985611510791366,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 4.3,
+"ai": {
+"stance": "반등 관찰",
+"score": 57,
+"buy": [
+18220,
+18350
+],
+"targets": [
+22700,
+25200
+],
+"stop": 17460,
+"rr": 5.35
+},
+"t": {
+"rsi": 18.4,
+"dd20": -33.41,
+"chg5": -8.13,
+"chg20": -19.03,
+"ma20": 22696.0,
+"volRatio": 0.46
+}
+},
+{
+"code": "002380",
+"name": "KCC",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 333000.0,
+"chgPct": -1.0401188707280795,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 2.86,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 57,
+"buy": [
+317500,
+325000
+],
+"targets": [
+367500,
+395500
+],
+"stop": 309500,
+"rr": 3.93
+},
+"t": {
+"rsi": 35.4,
+"dd20": -21.65,
+"chg5": -7.63,
+"chg20": -16.33,
+"ma20": 367325.0,
+"volRatio": 0.41
+}
+},
+{
+"code": "052690",
+"name": "한전기술",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 60200.0,
+"chgPct": -0.3311258278145712,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 2.3,
+"ai": {
+"stance": "반등 관찰",
+"score": 57,
+"buy": [
+58300,
+58400
+],
+"targets": [
+69200,
+74600
+],
+"stop": 56500,
+"rr": 5.86
+},
+"t": {
+"rsi": 24.2,
+"dd20": -33.11,
+"chg5": -10.28,
+"chg20": -32.13,
+"ma20": 72065.0,
+"volRatio": 0.43
+}
+},
+{
+"code": "103140",
+"name": "풍산",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 45300.0,
+"chgPct": -0.5488474204171201,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 1.27,
+"ai": {
+"stance": "반등 관찰",
+"score": 57,
+"buy": [
+43400,
+44300
+],
+"targets": [
+50300,
+53200
+],
+"stop": 42400,
+"rr": 4.43
+},
+"t": {
+"rsi": 28.6,
+"dd20": -26.1,
+"chg5": -9.94,
+"chg20": -22.43,
+"ma20": 51647.5,
+"volRatio": 0.47
+}
+},
+{
+"code": "207940",
+"name": "삼성바이오로직스",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 1337000.0,
+"chgPct": -1.9075568598679427,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 61.89,
+"ai": {
+"stance": "반등 관찰",
+"score": 56,
+"buy": [
+1260000,
+1307000
+],
+"targets": [
+1419000,
+1574000
+],
+"stop": 1230000,
+"rr": 2.53
+},
+"t": {
+"rsi": 28.1,
+"dd20": -15.27,
+"chg5": -2.76,
+"chg20": -2.12,
+"ma20": 1418550.0,
+"volRatio": 0.74
+}
+},
+{
+"code": "000810",
+"name": "삼성화재",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 513000.0,
+"chgPct": -0.1945525291828787,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 22.9,
+"ai": {
+"stance": "반등 관찰",
+"score": 56,
+"buy": [
+476000,
+499000
+],
+"targets": [
+568000,
+625000
+],
+"stop": 462000,
+"rr": 3.16
+},
+"t": {
+"rsi": 29.6,
+"dd20": -24.45,
+"chg5": -2.29,
+"chg20": -21.2,
+"ma20": 568100.0,
+"volRatio": 0.52
+}
+},
+{
+"code": "005490",
+"name": "POSCO홀딩스",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 248500.0,
+"chgPct": -1.1928429423459286,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 19.69,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 56,
+"buy": [
+239500,
+243500
+],
+"targets": [
+265000,
+288500
+],
+"stop": 234500,
+"rr": 3.32
+},
+"t": {
+"rsi": 39.4,
+"dd20": -14.01,
+"chg5": -4.24,
+"chg20": -9.8,
+"ma20": 264750.0,
+"volRatio": 0.6
+}
+},
+{
+"code": "010130",
+"name": "고려아연",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 766000.0,
+"chgPct": -0.13037809647978849,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 15.99,
+"ai": {
+"stance": "반등 관찰",
+"score": 56,
+"buy": [
+712000,
+742000
+],
+"targets": [
+854000,
+960000
+],
+"stop": 688000,
+"rr": 3.24
+},
+"t": {
+"rsi": 21.3,
+"dd20": -24.38,
+"chg5": -3.28,
+"chg20": -12.76,
+"ma20": 853650.0,
+"volRatio": 0.65
+}
+},
+{
+"code": "078930",
+"name": "GS",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 68400.0,
+"chgPct": -0.5813953488372103,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 6.35,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 56,
+"buy": [
+66000,
+66100
+],
+"targets": [
+78300,
+86700
+],
+"stop": 63700,
+"rr": 5.23
+},
+"t": {
+"rsi": 34.1,
+"dd20": -22.27,
+"chg5": -15.66,
+"chg20": -17.19,
+"ma20": 78330.0,
+"volRatio": 0.53
+}
+},
+{
+"code": "093320",
+"name": "케이아이엔엑스",
+"market": "코스닥",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스닥",
+"flag": "",
+"price": 171000.0,
+"chgPct": 0.0,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 0.83,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 56,
+"buy": [
+168900,
+170000
+],
+"targets": [
+174300,
+178900
+],
+"stop": 167900,
+"rr": 3.1
+},
+"t": {
+"rsi": 30.4,
+"dd20": -4.42,
+"chg5": -2.01,
+"chg20": -3.61,
+"ma20": 174290.0,
+"volRatio": 0.16
+}
+},
+{
+"code": "373220",
+"name": "LG에너지솔루션",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 302000.0,
+"chgPct": -2.1069692058346856,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 70.67,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 55,
+"buy": [
+286000,
+294500
+],
+"targets": [
+324000,
+363500
+],
+"stop": 278500,
+"rr": 2.84
+},
+"t": {
+"rsi": 34.8,
+"dd20": -17.26,
+"chg5": 0.0,
+"chg20": -15.17,
+"ma20": 323850.0,
+"volRatio": 0.26
+}
+},
+{
+"code": "042660",
+"name": "한화오션",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 41400.0,
+"chgPct": -2.473498233215543,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 12.69,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 55,
+"buy": [
+39500,
+40200
+],
+"targets": [
+46850,
+51000
+],
+"stop": 38300,
+"rr": 4.51
+},
+"t": {
+"rsi": 34.6,
+"dd20": -25.94,
+"chg5": -8.0,
+"chg20": -18.02,
+"ma20": 46845.0,
+"volRatio": 0.5
+}
+},
+{
+"code": "064350",
+"name": "현대로템",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 58100.0,
+"chgPct": -1.5254237288135575,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 6.34,
+"ai": {
+"stance": "반등 관찰",
+"score": 55,
+"buy": [
+54400,
+56200
+],
+"targets": [
+67400,
+73000
+],
+"stop": 52500,
+"rr": 4.33
+},
+"t": {
+"rsi": 26.6,
+"dd20": -27.65,
+"chg5": -12.76,
+"chg20": -26.46,
+"ma20": 69385.0,
+"volRatio": 0.85
+}
+},
+{
+"code": "088350",
+"name": "한화생명",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 3490.0,
+"chgPct": 0.4316546762589857,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 3.03,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 55,
+"buy": [
+3280,
+3415
+],
+"targets": [
+3790,
+4095
+],
+"stop": 3205,
+"rr": 3.11
+},
+"t": {
+"rsi": 33.5,
+"dd20": -17.69,
+"chg5": -5.16,
+"chg20": -15.8,
+"ma20": 3791.0,
+"volRatio": 0.56
+}
+},
+{
+"code": "001450",
+"name": "현대해상",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 33850.0,
+"chgPct": 0.2962962962963056,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 2.89,
+"ai": {
+"stance": "반등 관찰",
+"score": 55,
+"buy": [
+30900,
+32800
+],
+"targets": [
+38150,
+42250
+],
+"stop": 29850,
+"rr": 3.14
+},
+"t": {
+"rsi": 24.4,
+"dd20": -25.69,
+"chg5": -1.6,
+"chg20": -21.73,
+"ma20": 38132.5,
+"volRatio": 0.65
+}
+},
+{
+"code": "028670",
+"name": "팬오션",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 4790.0,
+"chgPct": -0.9307135470527417,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 2.56,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 55,
+"buy": [
+4625,
+4695
+],
+"targets": [
+5120,
+5560
+],
+"stop": 4530,
+"rr": 3.52
+},
+"t": {
+"rsi": 47.7,
+"dd20": -20.96,
+"chg5": -6.08,
+"chg20": -16.26,
+"ma20": 5118.5,
+"volRatio": 0.46
+}
+},
+{
+"code": "004370",
+"name": "농심",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 351500.0,
+"chgPct": -0.14204545454545858,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 2.14,
+"ai": {
+"stance": "반등 관찰",
+"score": 55,
+"buy": [
+328500,
+344000
+],
+"targets": [
+373500,
+412500
+],
+"stop": 319500,
+"rr": 2.21
+},
+"t": {
+"rsi": 23.6,
+"dd20": -16.11,
+"chg5": 2.78,
+"chg20": -9.41,
+"ma20": 373550.0,
+"volRatio": 0.6
+}
+},
+{
+"code": "096530",
+"name": "씨젠",
+"market": "코스닥",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스닥",
+"flag": "",
+"price": 24950.0,
+"chgPct": 1.6293279022403295,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 1.17,
+"ai": {
+"stance": "반등 관찰",
+"score": 55,
+"buy": [
+23200,
+24250
+],
+"targets": [
+26700,
+30550
+],
+"stop": 22500,
+"rr": 2.41
+},
+"t": {
+"rsi": 18.0,
+"dd20": -26.4,
+"chg5": 4.39,
+"chg20": -25.74,
+"ma20": 26680.0,
+"volRatio": 0.6
+}
+},
+{
+"code": "028260",
+"name": "삼성물산",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 245500.0,
+"chgPct": 0.8213552361396204,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 39.81,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 54,
+"buy": [
+230000,
+237500
+],
+"targets": [
+278000,
+308000
+],
+"stop": 222000,
+"rr": 3.77
+},
+"t": {
+"rsi": 37.8,
+"dd20": -23.64,
+"chg5": -9.91,
+"chg20": -24.11,
+"ma20": 277825.0,
+"volRatio": 0.59
+}
+},
+{
+"code": "004020",
+"name": "현대제철",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 26200.0,
+"chgPct": -3.3210332103321027,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 3.5,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 54,
+"buy": [
+24950,
+25650
+],
+"targets": [
+28050,
+30100
+],
+"stop": 24400,
+"rr": 3.07
+},
+"t": {
+"rsi": 36.9,
+"dd20": -12.96,
+"chg5": -8.07,
+"chg20": -0.38,
+"ma20": 28045.0,
+"volRatio": 1.05
+}
+},
+{
+"code": "475150",
+"name": "SK이터닉스",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 27450.0,
+"chgPct": -0.9025270758122761,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 0.94,
+"ai": {
+"stance": "반등 관찰",
+"score": 54,
+"buy": [
+25250,
+26350
+],
+"targets": [
+32900,
+36200
+],
+"stop": 24150,
+"rr": 4.33
+},
+"t": {
+"rsi": 19.8,
+"dd20": -32.72,
+"chg5": -11.88,
+"chg20": -25.91,
+"ma20": 33955.0,
+"volRatio": 0.41
+}
+},
+{
+"code": "383310",
+"name": "에코프로에이치엔",
+"market": "코스닥",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스닥",
+"flag": "",
+"price": 19520.0,
+"chgPct": -3.3663366336633693,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 0.41,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 54,
+"buy": [
+18670,
+18770
+],
+"targets": [
+22850,
+25500
+],
+"stop": 17920,
+"rr": 5.16
+},
+"t": {
+"rsi": 32.5,
+"dd20": -31.87,
+"chg5": -7.92,
+"chg20": -16.94,
+"ma20": 22840.0,
+"volRatio": 0.72
+}
+},
+{
+"code": "138930",
+"name": "BNK금융지주",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 12480.0,
+"chgPct": -1.4996053670086829,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 3.83,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 53,
+"buy": [
+12190,
+12230
+],
+"targets": [
+13000,
+13780
+],
+"stop": 11940,
+"rr": 2.91
+},
+"t": {
+"rsi": 44.4,
+"dd20": -9.43,
+"chg5": -6.02,
+"chg20": -7.56,
+"ma20": 12997.0,
+"volRatio": 0.74
+}
+},
+{
+"code": "011780",
+"name": "금호석유화학",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 91700.0,
+"chgPct": -0.21762785636560977,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 2.29,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 53,
+"buy": [
+87600,
+89800
+],
+"targets": [
+98100,
+107000
+],
+"stop": 85700,
+"rr": 3.13
+},
+"t": {
+"rsi": 48.3,
+"dd20": -19.49,
+"chg5": -1.4,
+"chg20": -13.73,
+"ma20": 98095.0,
+"volRatio": 0.7
+}
+},
+{
+"code": "006360",
+"name": "GS건설",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 25250.0,
+"chgPct": -0.5905511811023612,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 2.16,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 53,
+"buy": [
+23800,
+24300
+],
+"targets": [
+28800,
+32750
+],
+"stop": 22850,
+"rr": 3.94
+},
+"t": {
+"rsi": 32.1,
+"dd20": -22.9,
+"chg5": -16.25,
+"chg20": -14.12,
+"ma20": 28780.0,
+"volRatio": 0.48
+}
+},
+{
+"code": "004990",
+"name": "롯데지주",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 21200.0,
+"chgPct": -3.6363636363636376,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 2.11,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 53,
+"buy": [
+20500,
+20850
+],
+"targets": [
+22150,
+23500
+],
+"stop": 20150,
+"rr": 2.82
+},
+"t": {
+"rsi": 38.1,
+"dd20": -9.79,
+"chg5": -6.61,
+"chg20": -1.4,
+"ma20": 22162.5,
+"volRatio": 0.88
+}
+},
+{
+"code": "QQQ",
+"name": "인베스코 QQQ",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "etf",
+"cat": "미국 ETF",
+"flag": null,
+"price": 658.938,
+"chgPct": 1.2209096913931017,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "관망",
+"score": 43,
+"buy": [
+625.63,
+647.84
+],
+"targets": [
+661.94,
+701.45
+],
+"stop": 595.13,
+"rr": 0.61
+},
+"t": {
+"rsi": 44.7,
+"dd20": -6.06,
+"chg5": 8.3,
+"chg20": -4.57,
+"ma20": 661.9353850000001,
+"volRatio": 0.48
+}
+},
+{
+"code": "AAPL",
+"name": "애플",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 354.96,
+"chgPct": -0.9984938918949138,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "추격 자제 · 눌림 대기",
+"score": 52,
+"buy": [
+343.59,
+351.17
+],
+"targets": [
+366.33,
+373.91
+],
+"stop": 321.54,
+"rr": 0.73
+},
+"t": {
+"rsi": 54.7,
+"dd20": -1.63,
+"chg5": 3.62,
+"chg20": 3.0,
+"ma20": 349.6695,
+"volRatio": 0.4
+}
+},
+{
+"code": "AVGO",
+"name": "브로드컴",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 327.92,
+"chgPct": 4.988153934814643,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "추격 자제 · 눌림 대기",
+"score": 44,
+"buy": [
+295.51,
+317.12
+],
+"targets": [
+360.33,
+369.82
+],
+"stop": 267.2,
+"rr": 1.38
+},
+"t": {
+"rsi": 52.2,
+"dd20": -11.33,
+"chg5": 7.72,
+"chg20": 0.56,
+"ma20": 325.44849999999997,
+"volRatio": 0.41
+}
+},
+{
+"code": "VOO",
+"name": "뱅가드 S&P500 ETF",
+"market": "NYSE Arca",
+"ccy": "USD",
+"kind": "etf",
+"cat": "미국 ETF",
+"flag": null,
+"price": 673.825,
+"chgPct": 0.6024276265695239,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "관망",
+"score": 43,
+"buy": [
+651.73,
+666.46
+],
+"targets": [
+677.71,
+707.09
+],
+"stop": 623.88,
+"rr": 0.53
+},
+"t": {
+"rsi": 42.6,
+"dd20": -4.7,
+"chg5": 6.02,
+"chg20": -3.02,
+"ma20": 677.7057500000001,
+"volRatio": 0.51
+}
+},
+{
+"code": "IWM",
+"name": "iShares 러셀2000",
+"market": "NYSE Arca",
+"ccy": "USD",
+"kind": "etf",
+"cat": "미국 ETF",
+"flag": null,
+"price": 273.52,
+"chgPct": -0.09861572738231184,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "관망",
+"score": 43,
+"buy": [
+264.85,
+270.63
+],
+"targets": [
+273.59,
+286.17
+],
+"stop": 253.43,
+"rr": 0.41
+},
+"t": {
+"rsi": 41.1,
+"dd20": -4.42,
+"chg5": 6.59,
+"chg20": -2.08,
+"ma20": 273.588,
+"volRatio": 0.47
+}
+},
+{
+"code": "SOXX",
+"name": "iShares 반도체 ETF",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "etf",
+"cat": "미국 ETF",
+"flag": null,
+"price": 138.71,
+"chgPct": 3.4608786454837226,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "관망",
+"score": 38,
+"buy": [
+123.71,
+133.71
+],
+"targets": [
+141.67,
+159.97
+],
+"stop": 113.18,
+"rr": 0.83
+},
+"t": {
+"rsi": 45.1,
+"dd20": -13.29,
+"chg5": 12.41,
+"chg20": -11.75,
+"ma20": 141.66517,
+"volRatio": 0.54
+}
+},
+{
+"code": "DIA",
+"name": "SPDR 다우 ETF",
+"market": "NYSE Arca",
+"ccy": "USD",
+"kind": "etf",
+"cat": "미국 ETF",
+"flag": null,
+"price": 508.35,
+"chgPct": 0.14775413711582974,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "관망",
+"score": 43,
+"buy": [
+495.14,
+503.95
+],
+"targets": [
+511.02,
+536.6
+],
+"stop": 475.0,
+"rr": 0.47
+},
+"t": {
+"rsi": 40.2,
+"dd20": -5.26,
+"chg5": 5.67,
+"chg20": -1.7,
+"ma20": 511.02350000000007,
+"volRatio": 0.34
+}
+},
+{
+"code": "COIN",
+"name": "코인베이스",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 104.64,
+"chgPct": -2.2421524663677195,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "반등 관찰",
+"score": 55,
+"buy": [
+94.88,
+101.0
+],
+"targets": [
+122.6,
+133.78
+],
+"stop": 91.24,
+"rr": 3.68
+},
+"t": {
+"rsi": 24.9,
+"dd20": -31.76,
+"chg5": 2.62,
+"chg20": -27.1,
+"ma20": 122.59599999999998,
+"volRatio": 0.62
+}
+},
+{
+"code": "LLY",
+"name": "일라이 릴리",
+"market": "NYSE",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 1398.825,
+"chgPct": 0.4628765135954227,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "관망",
+"score": 44,
+"buy": [
+1344.41,
+1380.69
+],
+"targets": [
+1399.66,
+1475.25
+],
+"stop": 1315.08,
+"rr": 0.78
+},
+"t": {
+"rsi": 47.2,
+"dd20": -5.18,
+"chg5": 3.84,
+"chg20": -1.32,
+"ma20": 1399.6607500000002,
+"volRatio": 0.4
+}
+},
+{
+"code": "NVDA",
+"name": "엔비디아",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 151.12,
+"chgPct": 0.41863246727356085,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 38,
+"buy": [
+129.28,
+143.84
+],
+"targets": [
+166.64,
+209.36
+],
+"stop": 117.22,
+"rr": 1.56
+},
+"t": {
+"rsi": 38.5,
+"dd20": -28.03,
+"chg5": 20.39,
+"chg20": -26.15,
+"ma20": 166.64300000000003,
+"volRatio": 0.43
+}
+},
+{
+"code": "META",
+"name": "메타",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 631.61,
+"chgPct": 0.42133045026711,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "추격 자제 · 눌림 대기",
+"score": 48,
+"buy": [
+596.3,
+619.84
+],
+"targets": [
+666.92,
+690.46
+],
+"stop": 546.91,
+"rr": 0.96
+},
+"t": {
+"rsi": 47.6,
+"dd20": -2.6,
+"chg5": 12.62,
+"chg20": 2.7,
+"ma20": 616.3210049999999,
+"volRatio": 0.55
+}
+},
+{
+"code": "GOOGL",
+"name": "알파벳(구글)",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 292.34,
+"chgPct": 6.320919406459113,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "추격 자제 · 눌림 대기",
+"score": 49,
+"buy": [
+274.01,
+286.23
+],
+"targets": [
+310.67,
+322.89
+],
+"stop": 256.62,
+"rr": 1.3
+},
+"t": {
+"rsi": 52.2,
+"dd20": -4.14,
+"chg5": 10.2,
+"chg20": 4.47,
+"ma20": 283.2305,
+"volRatio": 0.78
+}
+},
+{
+"code": "ORCL",
+"name": "오라클",
+"market": "NYSE",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 110.68,
+"chgPct": 3.3137309810510773,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 42,
+"buy": [
+99.34,
+106.79
+],
+"targets": [
+116.18,
+130.77
+],
+"stop": 95.45,
+"rr": 1.72
+},
+"t": {
+"rsi": 43.3,
+"dd20": -15.36,
+"chg5": 9.38,
+"chg20": -15.3,
+"ma20": 116.181,
+"volRatio": 0.33
+}
+},
+{
+"code": "SCHD",
+"name": "슈왑 배당 ETF",
+"market": "NYSE Arca",
+"ccy": "USD",
+"kind": "etf",
+"cat": "미국 ETF",
+"flag": null,
+"price": 35.505,
+"chgPct": -0.462573591253157,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "추격 자제 · 눌림 대기",
+"score": 48,
+"buy": [
+34.68,
+35.23
+],
+"targets": [
+36.33,
+36.88
+],
+"stop": 33.58,
+"rr": 1.0
+},
+"t": {
+"rsi": 48.5,
+"dd20": -2.41,
+"chg5": 4.61,
+"chg20": -0.77,
+"ma20": 35.37774999999999,
+"volRatio": 0.74
+}
+},
+{
+"code": "JPM",
+"name": "JP모건",
+"market": "NYSE",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 324.51,
+"chgPct": 0.47993559573942246,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "관망",
+"score": 48,
+"buy": [
+313.46,
+320.83
+],
+"targets": [
+332.0,
+353.98
+],
+"stop": 305.5,
+"rr": 1.28
+},
+"t": {
+"rsi": 34.2,
+"dd20": -9.81,
+"chg5": 4.5,
+"chg20": -3.72,
+"ma20": 332.0025,
+"volRatio": 0.46
+}
+},
+{
+"code": "INTC",
+"name": "인텔",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 59.0,
+"chgPct": 2.7874564459930307,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 42,
+"buy": [
+52.09,
+56.7
+],
+"targets": [
+65.91,
+70.51
+],
+"stop": 46.86,
+"rr": 1.53
+},
+"t": {
+"rsi": 49.5,
+"dd20": -10.23,
+"chg5": 15.05,
+"chg20": -10.28,
+"ma20": 57.291,
+"volRatio": 0.36
+}
+},
+{
+"code": "MSFT",
+"name": "마이크로소프트",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 486.48,
+"chgPct": -1.2924824997463724,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "반등 관찰",
+"score": 65,
+"buy": [
+477.39,
+478.32
+],
+"targets": [
+513.5,
+551.75
+],
+"stop": 469.23,
+"rr": 4.13
+},
+"t": {
+"rsi": 19.9,
+"dd20": -13.0,
+"chg5": 0.4,
+"chg20": -6.79,
+"ma20": 513.5015,
+"volRatio": 0.52
+}
+},
+{
+"code": "PLTR",
+"name": "팔란티어",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 171.6,
+"chgPct": -0.33106813033628724,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "추격 자제 · 눌림 대기",
+"score": 50,
+"buy": [
+158.34,
+167.18
+],
+"targets": [
+184.86,
+187.55
+],
+"stop": 137.86,
+"rr": 0.89
+},
+"t": {
+"rsi": 51.9,
+"dd20": -8.5,
+"chg5": 19.59,
+"chg20": -6.79,
+"ma20": 164.4745,
+"volRatio": 0.41
+}
+},
+{
+"code": "SPY",
+"name": "SPDR S&P500 ETF",
+"market": "NYSE Arca",
+"ccy": "USD",
+"kind": "etf",
+"cat": "미국 ETF",
+"flag": null,
+"price": 733.06,
+"chgPct": 0.65081282952546,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "관망",
+"score": 43,
+"buy": [
+708.8,
+724.97
+],
+"targets": [
+737.14,
+775.64
+],
+"stop": 678.66,
+"rr": 0.53
+},
+"t": {
+"rsi": 42.8,
+"dd20": -5.49,
+"chg5": 6.27,
+"chg20": -3.0,
+"ma20": 737.144,
+"volRatio": 0.4
+}
+},
+{
+"code": "ASML",
+"name": "ASML",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 1322.455,
+"chgPct": -0.2537976688990695,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 52,
+"buy": [
+1235.1,
+1287.98
+],
+"targets": [
+1419.13,
+1598.29
+],
+"stop": 1200.62,
+"rr": 2.59
+},
+"t": {
+"rsi": 32.6,
+"dd20": -17.39,
+"chg5": 4.44,
+"chg20": -15.55,
+"ma20": 1419.1282499999998,
+"volRatio": 0.54
+}
+},
+{
+"code": "TSM",
+"name": "TSMC",
+"market": "NYSE",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 366.465,
+"chgPct": 3.7145525556121495,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "관망",
+"score": 39,
+"buy": [
+330.74,
+354.56
+],
+"targets": [
+373.59,
+416.8
+],
+"stop": 306.57,
+"rr": 0.86
+},
+"t": {
+"rsi": 44.9,
+"dd20": -12.08,
+"chg5": 14.98,
+"chg20": -9.77,
+"ma20": 373.59475000000003,
+"volRatio": 0.54
+}
+},
+{
+"code": "MU",
+"name": "마이크론",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 701.48,
+"chgPct": 8.42878120411159,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "관망",
+"score": 34,
+"buy": [
+596.47,
+666.48
+],
+"targets": [
+719.27,
+892.08
+],
+"stop": 513.13,
+"rr": 0.74
+},
+"t": {
+"rsi": 47.5,
+"dd20": -21.37,
+"chg5": 17.99,
+"chg20": -20.71,
+"ma20": 719.2725,
+"volRatio": 0.71
+}
+},
+{
+"code": "GLD",
+"name": "SPDR 금 ETF",
+"market": "NYSE Arca",
+"ccy": "USD",
+"kind": "etf",
+"cat": "미국 ETF",
+"flag": null,
+"price": 332.65,
+"chgPct": -0.5233253588516784,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "반등 관찰",
+"score": 55,
+"buy": [
+319.62,
+328.31
+],
+"targets": [
+351.17,
+367.4
+],
+"stop": 309.62,
+"rr": 1.9
+},
+"t": {
+"rsi": 22.8,
+"dd20": -12.5,
+"chg5": 3.03,
+"chg20": -6.5,
+"ma20": 351.1714999999999,
+"volRatio": 0.41
+}
+},
+{
+"code": "TLT",
+"name": "iShares 20년+ 국채",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "etf",
+"cat": "미국 ETF",
+"flag": null,
+"price": 81.565,
+"chgPct": 0.36298757228989675,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "추격 자제 · 눌림 대기",
+"score": 53,
+"buy": [
+80.32,
+81.15
+],
+"targets": [
+82.81,
+83.64
+],
+"stop": 78.69,
+"rr": 1.02
+},
+"t": {
+"rsi": 47.3,
+"dd20": -1.5,
+"chg5": 0.14,
+"chg20": -0.34,
+"ma20": 81.02574999999999,
+"volRatio": 0.52
+}
+},
+{
+"code": "SMH",
+"name": "VanEck 반도체 ETF",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "etf",
+"cat": "미국 ETF",
+"flag": null,
+"price": 451.06,
+"chgPct": 2.4996591373903643,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "관망",
+"score": 40,
+"buy": [
+405.03,
+435.72
+],
+"targets": [
+466.94,
+532.76
+],
+"stop": 378.54,
+"rr": 1.11
+},
+"t": {
+"rsi": 43.0,
+"dd20": -15.34,
+"chg5": 12.75,
+"chg20": -13.67,
+"ma20": 466.94300000000004,
+"volRatio": 0.54
+}
+},
+{
+"code": "TSLA",
+"name": "테슬라",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 412.97,
+"chgPct": 3.242500000000015,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "추격 자제 · 눌림 대기",
+"score": 51,
+"buy": [
+383.55,
+403.16
+],
+"targets": [
+442.39,
+462.01
+],
+"stop": 328.34,
+"rr": 0.75
+},
+"t": {
+"rsi": 61.1,
+"dd20": -0.97,
+"chg5": 19.42,
+"chg20": 3.29,
+"ma20": 382.64050000000003,
+"volRatio": 0.82
+}
+},
+{
+"code": "AMZN",
+"name": "아마존",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 257.699,
+"chgPct": 1.4083897371320653,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "관망",
+"score": 44,
+"buy": [
+242.66,
+252.69
+],
+"targets": [
+258.57,
+275.34
+],
+"stop": 230.95,
+"rr": 0.65
+},
+"t": {
+"rsi": 44.5,
+"dd20": -6.41,
+"chg5": 4.41,
+"chg20": 7.22,
+"ma20": 258.57144999999997,
+"volRatio": 0.39
+}
+},
+{
+"code": "AMD",
+"name": "AMD",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 431.49,
+"chgPct": 1.6370660008479643,
+"asOf": "2026-12-01 04:37 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 39,
+"buy": [
+370.4,
+408.13
+],
+"targets": [
+478.46,
+594.0
+],
+"stop": 347.04,
+"rr": 2.11
+},
+"t": {
+"rsi": 40.2,
+"dd20": -27.36,
+"chg5": 1.67,
+"chg20": -14.52,
+"ma20": 478.4605,
+"volRatio": 0.34
+}
+},
+{
+"code": "NFLX",
+"name": "넷플릭스",
+"market": "나스닥",
+"ccy": "USD",
+"kind": "stock",
+"cat": "미국 주식",
+"flag": null,
+"price": 61.425,
+"chgPct": 0.8124076809453484,
+"asOf": "2026-12-01 04:38 KST",
+"lastDate": "2026-11-30",
+"stale": false,
+"mcapJo": null,
+"ai": {
+"stance": "관망",
+"score": 43,
+"buy": [
+58.5,
+60.45
+],
+"targets": [
+61.59,
+67.49
+],
+"stop": 55.58,
+"rr": 0.55
+},
+"t": {
+"rsi": 41.4,
+"dd20": -8.99,
+"chg5": 8.28,
+"chg20": -1.06,
+"ma20": 61.59425,
+"volRatio": 0.52
 }
 },
 {
@@ -2510,29 +2732,29 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 1201000,
-"chgPct": 8.198198198198202,
-"asOf": "오늘 15:21 장중",
+"price": 1053000.0,
+"chgPct": 2.233009708737854,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 744.26,
 "ai": {
-"stance": "관망",
-"score": 41,
+"stance": "분할 매수 관찰",
+"score": 49,
 "buy": [
-1066000,
-1156000
+963000,
+1008000
 ],
 "targets": [
 1208000,
-1498000
+1412000
 ],
-"stop": 982000,
-"rr": 0.75
+"stop": 918000,
+"rr": 3.3
 },
 "t": {
 "rsi": 44.6,
-"dd20": -19.83,
+"dd20": -29.71,
 "chg5": -10.99,
 "chg20": -31.0,
 "ma20": 1207950.0,
@@ -2547,29 +2769,29 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 769000,
-"chgPct": 11.935953420669577,
-"asOf": "오늘 15:21 장중",
+"price": 652000.0,
+"chgPct": 2.677165354330713,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 86.01,
 "ai": {
-"stance": "추격 자제 · 눌림 대기",
-"score": 45,
+"stance": "분할 매수 관찰",
+"score": 44,
 "buy": [
-675000,
-738000
+590000,
+621000
 ],
 "targets": [
-863000,
-959000
+759000,
+902000
 ],
-"stop": 597000,
-"rr": 1.42
+"stop": 558000,
+"rr": 3.29
 },
 "t": {
 "rsi": 42.0,
-"dd20": -19.81,
+"dd20": -32.01,
 "chg5": -11.77,
 "chg20": -31.58,
 "ma20": 759150.0,
@@ -2584,29 +2806,29 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 153700,
-"chgPct": 6.000000000000005,
-"asOf": "오늘 15:21 장중",
+"price": 137000.0,
+"chgPct": 1.6320474777448135,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 109.92,
 "ai": {
-"stance": "관망",
-"score": 43,
+"stance": "분할 매수 관찰",
+"score": 52,
 "buy": [
-138200,
-148500
+126700,
+131800
 ],
 "targets": [
 157700,
-179000
+178400
 ],
-"stop": 127400,
-"rr": 0.9
+"stop": 121500,
+"rr": 3.67
 },
 "t": {
 "rsi": 42.5,
-"dd20": -14.13,
+"dd20": -23.46,
 "chg5": -13.02,
 "chg20": -25.5,
 "ma20": 157735.0,
@@ -2621,29 +2843,29 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 913000,
-"chgPct": 11.20584652862362,
-"asOf": "오늘 15:21 장중",
+"price": 784000.0,
+"chgPct": 3.8410596026489996,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 58.56,
 "ai": {
 "stance": "분할 매수 관찰",
-"score": 44,
+"score": 46,
 "buy": [
-793000,
-873000
+743000,
+744000
 ],
 "targets": [
-1033000,
-1227000
+900000,
+1105000
 ],
 "stop": 703000,
-"rr": 1.55
+"rr": 3.85
 },
 "t": {
 "rsi": 44.1,
-"dd20": -25.59,
+"dd20": -36.1,
 "chg5": -11.41,
 "chg20": -39.37,
 "ma20": 899750.0,
@@ -2658,70 +2880,33 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 279500,
-"chgPct": 3.90334572490707,
-"asOf": "오늘 15:21 장중",
+"price": 259000.0,
+"chgPct": -3.8961038961038974,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 52.7,
 "ai": {
-"stance": "추격 자제 · 눌림 대기",
-"score": 49,
+"stance": "분할 매수 관찰",
+"score": 48,
 "buy": [
-259000,
-272500
+240500,
+252000
 ],
 "targets": [
-300000,
+271000,
 308000
 ],
 "stop": 233500,
-"rr": 1.07
+"rr": 1.96
 },
 "t": {
 "rsi": 40.3,
-"dd20": -9.25,
+"dd20": -15.91,
 "chg5": -3.18,
 "chg20": -11.45,
 "ma20": 271150.0,
 "volRatio": 0.71
-}
-},
-{
-"code": "373220",
-"name": "LG에너지솔루션",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 321000,
-"chgPct": 1.4218009478673022,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 70.67,
-"ai": {
-"stance": "관망",
-"score": 47,
-"buy": [
-298000,
-313500
-],
-"targets": [
-324000,
-365000
-],
-"stop": 278500,
-"rr": 0.67
-},
-"t": {
-"rsi": 34.8,
-"dd20": -12.05,
-"chg5": 0.0,
-"chg20": -15.17,
-"ma20": 323850.0,
-"volRatio": 0.26
 }
 },
 {
@@ -2732,33 +2917,70 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 260000,
-"chgPct": 10.403397027600846,
-"asOf": "오늘 15:21 장중",
+"price": 224000.0,
+"chgPct": 1.8181818181818077,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 44.8,
 "ai": {
-"stance": "추격 자제 · 눌림 대기",
-"score": 46,
+"stance": "분할 매수 관찰",
+"score": 48,
 "buy": [
-236000,
-252000
+208000,
+216000
 ],
 "targets": [
-284000,
-300500
+247000,
+276000
 ],
-"stop": 208500,
-"rr": 1.14
+"stop": 199800,
+"rr": 2.88
 },
 "t": {
 "rsi": 45.9,
-"dd20": -5.71,
+"dd20": -18.77,
 "chg5": -12.33,
 "chg20": -19.42,
 "ma20": 246750.0,
 "volRatio": 0.7
+}
+},
+{
+"code": "105560",
+"name": "KB금융",
+"market": "코스피",
+"ccy": "KRW",
+"kind": "stock",
+"cat": "코스피",
+"flag": "",
+"price": 145300.0,
+"chgPct": -1.8906144496961486,
+"asOf": "2026-11-26 종가",
+"lastDate": "2026-11-26",
+"stale": false,
+"mcapJo": 51.54,
+"ai": {
+"stance": "분할 매수 관찰",
+"score": 52,
+"buy": [
+138700,
+142000
+],
+"targets": [
+152800,
+163700
+],
+"stop": 135500,
+"rr": 2.52
+},
+"t": {
+"rsi": 43.7,
+"dd20": -11.24,
+"chg5": -4.97,
+"chg20": -7.33,
+"ma20": 152805.0,
+"volRatio": 1.42
 }
 },
 {
@@ -2769,70 +2991,33 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 98600,
-"chgPct": 4.118268215417098,
-"asOf": "오늘 15:21 장중",
+"price": 93700.0,
+"chgPct": -2.3958333333333304,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 36.58,
 "ai": {
-"stance": "추격 자제 · 눌림 대기",
-"score": 49,
+"stance": "관망",
+"score": 45,
 "buy": [
-92100,
-96400
+87200,
+91500
 ],
 "targets": [
-105100,
+94600,
 106400
 ],
 "stop": 81600,
-"rr": 0.86
+"rr": 0.68
 },
 "t": {
 "rsi": 38.5,
-"dd20": -7.33,
+"dd20": -11.94,
 "chg5": 2.4,
 "chg20": -13.48,
 "ma20": 94570.0,
 "volRatio": 1.3
-}
-},
-{
-"code": "028260",
-"name": "삼성물산",
-"market": "코스피",
-"ccy": "KRW",
-"kind": "stock",
-"cat": "코스피",
-"flag": "",
-"price": 276000,
-"chgPct": 6.563706563706573,
-"asOf": "오늘 15:21 장중",
-"lastDate": "2026-11-26",
-"stale": false,
-"mcapJo": 39.81,
-"ai": {
-"stance": "관망",
-"score": 43,
-"buy": [
-252500,
-268000
-],
-"targets": [
-278000,
-321500
-],
-"stop": 231000,
-"rr": 0.6
-},
-"t": {
-"rsi": 37.8,
-"dd20": -14.15,
-"chg5": -9.91,
-"chg20": -24.11,
-"ma20": 277825.0,
-"volRatio": 0.59
 }
 },
 {
@@ -2843,29 +3028,29 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 85200,
-"chgPct": 1.5494636471990564,
-"asOf": "오늘 15:21 장중",
+"price": 84700.0,
+"chgPct": -0.4700352526439522,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 39.21,
 "ai": {
 "stance": "분할 매수 관찰",
-"score": 49,
+"score": 50,
 "buy": [
 81800,
-83500
+83000
 ],
 "targets": [
 86600,
 90900
 ],
 "stop": 80100,
-"rr": 1.53
+"rr": 1.8
 },
 "t": {
 "rsi": 45.8,
-"dd20": -6.27,
+"dd20": -6.82,
 "chg5": -1.05,
 "chg20": -4.29,
 "ma20": 86560.0,
@@ -2880,29 +3065,29 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 223000,
-"chgPct": 0.9049773755656076,
-"asOf": "오늘 15:21 장중",
+"price": 215500.0,
+"chgPct": -0.691244239631339,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 50.02,
 "ai": {
 "stance": "추격 자제 · 눌림 대기",
-"score": 54,
+"score": 55,
 "buy": [
-210500,
-219000
+203000,
+211500
 ],
 "targets": [
-235500,
-244000
+228000,
+236500
 ],
 "stop": 183300,
-"rr": 0.67
+"rr": 0.89
 },
 "t": {
 "rsi": 53.5,
-"dd20": 1.36,
+"dd20": -2.05,
 "chg5": 0.23,
 "chg20": 13.84,
 "ma20": 207475.0,
@@ -2917,29 +3102,29 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 466500,
-"chgPct": 3.0939226519337115,
-"asOf": "오늘 15:21 장중",
+"price": 418000.0,
+"chgPct": 0.0,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 33.68,
 "ai": {
-"stance": "추격 자제 · 눌림 대기",
+"stance": "분할 매수 관찰",
 "score": 45,
 "buy": [
-412000,
-448500
+380500,
+400000
 ],
 "targets": [
-521000,
+462500,
 555000
 ],
 "stop": 362500,
-"rr": 1.34
+"rr": 2.59
 },
 "t": {
 "rsi": 41.5,
-"dd20": -15.95,
+"dd20": -24.68,
 "chg5": -2.45,
 "chg20": -22.3,
 "ma20": 462350.0,
@@ -2954,29 +3139,29 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 238500,
-"chgPct": 3.470715835141003,
-"asOf": "오늘 15:21 장중",
+"price": 223000.0,
+"chgPct": 0.9049773755656076,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 15.78,
 "ai": {
-"stance": "추격 자제 · 눌림 대기",
-"score": 50,
+"stance": "분할 매수 관찰",
+"score": 52,
 "buy": [
-223500,
-233500
+212000,
+218000
 ],
 "targets": [
-253500,
+235500,
 263000
 ],
 "stop": 207000,
-"rr": 1.16
+"rr": 2.55
 },
 "t": {
 "rsi": 37.9,
-"dd20": -9.32,
+"dd20": -15.21,
 "chg5": -3.46,
 "chg20": -4.29,
 "ma20": 235425.0,
@@ -2991,29 +3176,29 @@
 "kind": "stock",
 "cat": "코스피",
 "flag": "",
-"price": 49450,
-"chgPct": 1.1247443762781195,
-"asOf": "오늘 15:21 장중",
+"price": 47800.0,
+"chgPct": -1.3415892672858587,
+"asOf": "2026-11-26 종가",
 "lastDate": "2026-11-26",
 "stale": false,
 "mcapJo": 4.58,
 "ai": {
 "stance": "분할 매수 관찰",
-"score": 48,
+"score": 52,
 "buy": [
-47100,
-48400
+45700,
+46750
 ],
 "targets": [
 50600,
 54800
 ],
-"stop": 46050,
-"rr": 1.68
+"stop": 44700,
+"rr": 2.8
 },
 "t": {
 "rsi": 38.3,
-"dd20": -9.76,
+"dd20": -12.77,
 "chg5": -7.72,
 "chg20": -2.75,
 "ma20": 50605.0,
