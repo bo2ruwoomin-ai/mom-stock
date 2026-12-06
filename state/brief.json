@@ -1,5 +1,5 @@
 {
-"builtAt": "2026-12-06 08:24 KST",
+"builtAt": "2026-12-07 08:32 KST",
 "krxDate": "2026-12-04",
 "usDate": "2026-12-04",
 "quotes": [
@@ -8,8 +8,8 @@
 "name": "코스피",
 "group": "KR",
 "value": 5241.55,
-"chg": -276.72,
-"chgPct": -5.01,
+"chg": 0.0,
+"chgPct": 0.0,
 "digits": 2,
 "unit": "",
 "at": "최근 마감",
@@ -20,8 +20,8 @@
 "name": "코스닥",
 "group": "KR",
 "value": 711.39,
-"chg": -44.74,
-"chgPct": -5.92,
+"chg": 0.0,
+"chgPct": 0.0,
 "digits": 2,
 "unit": "",
 "at": "최근 마감",
@@ -91,24 +91,24 @@
 "id": "USDKRW",
 "name": "원·달러",
 "group": "FX",
-"value": 1322.7,
-"chg": 6.31,
-"chgPct": 0.48,
+"value": 1318.75,
+"chg": 2.36,
+"chgPct": 0.18,
 "digits": 2,
 "unit": "원",
-"at": "2026-12-05 12:30 KST",
+"at": "2026-12-07 08:29 KST",
 "note": "Yahoo Finance"
 },
 {
 "id": "WTI",
 "name": "WTI 유가",
 "group": "CMD",
-"value": 83.15,
-"chg": -1.21,
-"chgPct": -1.43,
+"value": 83.05,
+"chg": -0.1,
+"chgPct": -0.12,
 "digits": 2,
 "unit": "$",
-"at": "2026-12-05 06:59 KST",
+"at": "2026-12-07 08:21 KST",
 "note": "Yahoo Finance"
 },
 {
@@ -152,12 +152,12 @@
 "id": "GOLD",
 "name": "금",
 "group": "CMD",
-"value": 3783.3,
-"chg": 12.4,
-"chgPct": 0.33,
+"value": 3825.5,
+"chg": 42.2,
+"chgPct": 1.12,
 "digits": 1,
 "unit": "$",
-"at": "2026-12-05 06:59 KST",
+"at": "2026-12-07 08:21 KST",
 "note": "Yahoo Finance"
 }
 ],
@@ -168,7 +168,7 @@
 "krxDate": "2026-12-03",
 "krxNewest": "2026-12-04",
 "usDate": "2026-12-04",
-"builtAt": "2026-12-06 08:24 KST"
+"builtAt": "2026-12-07 08:32 KST"
 },
 "items": [
 {
